@@ -1,0 +1,38 @@
+/* hero.css */
+
+.hero {
+  background-size: cover;
+  background-position: 60% center;
+  background-color: #1a3a6b;
+  min-height: 600px;
+}
+
+@media (min-width: 200px) {
+  .hero {
+    min-height: 852px;
+  }
+}
+
+.hero-title {
+  font-family: 'Inter', sans-serif;
+  text-shadow: 0 4px 7.4px rgba(0, 0, 0, 0.25);
+  line-height: 1.1;
+  font-size: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-title {
+    font-size: 4.3rem;
+  }
+}
+
+.hero-description,
+.hero-description p,
+.hero-description span {
+  font-size: 26px !important;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 140%;
+  color: #fff !important;
+  text-shadow: 0 4px 6.6px rgba(0, 0, 0, 0.25);
+}

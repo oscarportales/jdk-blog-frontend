@@ -1,0 +1,209 @@
+JDK BH WP Migration - Daily
+mié, 11 mar 2026
+
+0:00 - Orador no identificado
+Sí, vamos a ver.
+
+0:00 - JDK - Walter Ceron#+#Oscar Ernesto Romero portales
+A mí me dio miedo.
+
+0:05 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Ok. Me voy a poner en compañía. Perdón por no haberme asignado, pero ahorita todo bien. Este... Siéndolo concentrado. No, no, no, no.
+
+0:52 - JDK - Hector Torrez
+que es el menú de la aplicación. Entonces, el menú de la aplicación es el menú de para la página, porque al final crea la página, pero sigue creando la página.
+
+2:36 - JDK - Walter Ceron
+todos los datos de NASDAQ, o sea, el proceso de registro, donde muestra el logo, los links y el documento. Y aquí se puede ver que ya está el contador, Y esto es lo que vamos a hacer.
+
+3:13 - JDK - Hector Torrez
+Y la verdad, con el tema, podrá ser como hacer su detalle, a lo mejor hasta en el código. Si te vas al código y si te vas a los tipos, lo que sea un archivo, no sé qué se llame, blog.ts, es el que está dentro de los tipos del header, y así se No, no, no, una carpeta que se llama quiz, entre WordPress y Git creamos un objeto, porque pueden ser muchos, le puedes poner el nombre de nuestro WordPress o nuestro CD, esto es para que tengas Y como segunda mejora, puede guardar la URL que es portareca.site.local.env y las exponerse a un archivo. Esto puede ser un futuro. Un caso real, ¿no? Y un futuro te toca desbloquear. ¿Por qué la URL o el endpoint del backend cambió? Vas a tener que venir aquí y vas a tener que cambiar uno por uno, uno por uno. Entonces, se te va a hacer muy difícil, ¿no? Entonces, lo que casi siempre se hace es tener una variable en torno. Si no sabes eso, lo puedes investigar por un archivo. Porque tenés que tener un archivo donde, por ejemplo, podés que se llame API liberado, ¿no? Entonces, hay que guardar el archivo, el exportarse y poder usarla en cualquier parte de tu aplicación. Esto es para tenerlo centralizado. Con esto te diré que no vas a tener que repetir cosas donde las tenés tantas veces para cambiar. O puedes tener múltiples entornos. Esto ya es un poco más a futuro, pero siento que puede ser que cuando lo mantengan a trabajo. Puede tener entornos de pelo menos, que casi siempre son los más comunes, pero casi siempre pueden tener más, que se llama un entorno de kimono. ¿Qué demonstración? ¿Dónde para mostrarlo? ¿Qué? ¿Qué?
+
+7:24 - JDK - Hector Torrez
+Y eso es lo que está sucediendo en el mundo actual.
+
+7:27 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Y eso es lo que está sucediendo en el mundo actual.
+
+7:41 - JDK - Hector Torrez
+bastante bien, solo que en la parte del WordPress es, si te vas a Teams, regresar a Appearance, te vas a Teams, ok, no estoy por eso, porque ese 2025 por defecto no tiene Entonces lo que tenés que buscar es una otra template. En el caso nosotros utilizamos una template que se llama Astro, si no mal recuerdo, la puedes buscar en la template. No, esa Astra se llama, esa utilizamos. Pero esa template, antes de que necesite, de la ventaja y las desventajas, y puedes seguir si trae menús, pero ese template no trae 10 segundos, pero si traes ese template que te habilita a traerte sin instalarse ese template, vas a tener que, o sea, si vas a tener los menús, pero vas a tener que hacer dos cosas en el es crear los tips y al final es que. Por lo que es y entender lo que hacen. Entonces. API. Y si era, pero ese ya está. Bueno, estaba desfasado. Dice en letras rojas que está cerrado por un security issue. Entonces, teniendo opciones, buscar una manera de activar con Kodak algo que no es real, o buscar un template que sí te habita en los menús. Lo que puedo hacer es preguntarle a Oscar cómo hizo él. Porque Oscar creo que sí tiene el template de 2025. Pero a él sí le... No sé si a él le apareció... Bueno, creo que sí le apareció en los menús. No sé si le apareció a Oscar, pero no.
+
+10:26 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Sí, pero es que yo le hice como esas cosas de code snippets.
+
+10:30 - Oscar Ernesto Romero portales
+Para voltearlo con el código.
+
+10:32 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Ah, para voltearlo con el código. ¿Y para el TeamSames? Ese no lo lleve.
+
+10:38 - Oscar Ernesto Romero portales
+No hay ninguna forma.
+
+10:39 - JDK - Hector Torrez#+#JDK - Walter Ceron#+#Oscar Ernesto Romero portales
+Ah, ok.
+
+10:40 - JDK - Hector Torrez
+Entonces podrías quedarte con ese. Y si le vas a buscar que te pase el código, no es que lo copies. Lo peor es que es importante entender lo que hace.
+
+10:52 - JDK - Hector Torrez#+#JDK - Walter Ceron
+Porque lo ideal sería lo siguiente. Así como está en nuestro deploy.
+
+10:57 - JDK - Hector Torrez
+Es en Valuetrunks. Tener los managers y tener los team sharing, eso es como el comportamiento que hemos tenido. Y te digo por qué. Porque si te vas por página y por página vas a tener que estar creando un header. Entonces, o sea, si lo puedes tener en uno, no. Si lo puedes tener en blog y solo lo que venga en blog lo cambias, no. Pero se hace un poco no idóneo para así decirlo. Que tú, cuando quieras cambiar el header, vayas a cambiarlo dentro de la página blog. Entonces, eso.
+
+11:37 - Orador no identificado
+Ok.
+
+11:38 - JDK - Hector Torrez
+No sé si tienes alguna pregunta, porque eso sí te va a tocar investigarlo.
+
+11:47 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Sí, sí, ya.
+
+11:49 - JDK - Walter Ceron
+No, por el momento no, ya.
+
+11:53 - Oscar Ernesto Romero portales
+importante y lo voy a investigar. El menú y yo el menú lo dejé aquí con esto. Creé uno en español y en inglés para probar. También creé el plugin también de esto para pasarlo al español y inglés, las páginas. Y mi caso ya lo estructuré también. Entre comillas las indicaciones que me dijo. Ponerlo todo en una de otra carpeta, separarlo. Por ejemplo, los hooks, los que usé, los service, los tipos. Por ejemplo, en el... ¿Cómo se llama este? Ah, en el Team Settings, por ejemplo. Los logos los pasé en public, por así decirlo. Son los logos que iba a ocupar. Porque hasta después voy a investigar otra forma tal vez de buscar el Team Serien. El Team Serien lo tenés que crear con código.
+
+13:33 - JDK - Hector Torrez
+Si me das un... Bueno, presentá y al final si me das un momento les pasé el código.
+
+13:40 - Orador no identificado
+Ok.
+
+13:40 - Oscar Ernesto Romero portales
+Y por ejemplo aquí en los hooks que Que si yo llamo el menú del español a inglés, detecta el cambio. Por ejemplo, aquí estaría el código. Esto sería mi página, por así decirlo. Si yo cambio a inglés, se cambia automáticamente a inglés también. En los menús, Estos, yo los creé con link porque todavía no he creado la página, solo puse el nombre por así decirlo. Nombres, igual en este, solo los nombres, porque solo tiene una página.
+
+14:32 - Orador no identificado
+Por ejemplo aquí, todo esto hace los cambios que se guarda en inglés y español.
+
+14:45 - Oscar Ernesto Romero portales
+Es como el hook este que lo manda a llamar. Y eso creo que sería básicamente todo. Aunque yo si me adelanto un poquito la vuelta, que yo si hice español e inglés.
+
+15:07 - Orador no identificado
+Ok.
+
+15:07 - JDK - Hector Torrez
+De mi parte si lo hago bastante bien, pero si hay ciertas mejoras. Ok. O sea, si hiciste bien que pudiste resolver teniendo links en los menús. Pero el de Alex se había que crear las páginas, porque siempre la vas a tener que cambiar, ¿no? Sí.
+
+15:27 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+El problema está que...
+
+15:29 - JDK - Hector Torrez
+en lo que deben de tener en cuenta es que el wordpress a veces cuando los clientes piden wordpress es porque ellos quieren cambiar las cosas entonces se le va a hacer más difícil que le explique que tienen que crear el link y cambiarle el nombre a decirle ok, elija la página que quiera mostrar un poco más fácil ¿no? Entonces es un poco más fácil y lo segundo ya sería en el código que trabaja por el código Ok, se ven que tengas el UseBlock y tengas el SNS y te vas al UseMenu. Tienes lo mismo. ¿Dónde tenés? El archivo que te cambia SOS en el LAN. ¿Dónde está la acción? Sé que está en el header, ¿no? Sí.
+
+16:21 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+¿Pero cómo se la pasas?
+
+16:27 - Oscar Ernesto Romero portales
+Creo que era... Ok, va, ahí está.
+
+16:31 - JDK - Hector Torrez
+Lo que dice ahí es que el NADVAR, LAN, online change, etcétera. Ok. Para este momento sí es un buen approach, pero en el futuro vas a tener un problema. En el futuro es que el NADVAR no va a vivir dentro de la página bloc.
+
+16:56 - Orador no identificado
+Ah.
+
+16:56 - JDK - Hector Torrez
+Nagbar va a vivir en un layout, layout se llama, un layout aparte donde va, él siempre va a existir arriba de todo ¿no? Porque si no vas a tener que estar exponiendo Nagbar y abajo todo lo demás, entonces lo que puedes investigar es lo siguiente ¿no?
+
+17:17 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+¿Cómo tener un layout en React?
+
+17:24 - JDK - Hector Torrez
+y lo siguiente es Sustain, creo que se llama. Me lo busco. Sí, Sustain. Bueno, no, te voy a pasar la línea. Lo voy a pasar la línea aquí en el chat para que lo puedan observar. Con el layout vas a aprender de que siempre El header y el footer siempre van a vivir en el layout, porque es algo que siempre va a estar en toda la aplicación. Si te vas al link que yo les pasé, donde estaba ya deployado el proyecto que estamos trabajando nosotros, si te vas al layout, el header y el footer siempre se repiten en todas las páginas. Entonces lo ideal es, hay una cosa que se llama Drive, que es Don't Repeat Yourself, prácticamente es lo más ideal es que tú lo puedas solo exportar en un lugar y ya no lo muevas, ya no lo estás exportando en las diferentes páginas, para eso sirven los layouts. Y el System, que va a servir de que es como un Use State, solo que global, es como un Store, donde globalmente vas a poder guardar el lang, que es s, o, n y vas a poder tener toda la lógica que vos quieras y esto en los componentes o páginas que lo necesites lo vas a poder exponer así no estás creando o pasando por por qué decirlo porque cuando te muevas el general layout vas a tener que buscar una manera de pasar ese lang hacia los componentes entonces vas a tener pasando pro por pro y en algunas ocasiones no vas a poder, entonces lo ideal sería que lo tengas en un store en sustain, eso yo
+
+19:27 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+voy a tocar investigarlo. Y lo tercero era que cuando veo que cambias entre LAN y LAN sale un cargando, eso lo vas a tener que cambiar porque se ve extraño.
+
+19:41 - Oscar Ernesto Romero portales
+Eso también tengo que quitarlo.
+
+19:43 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Entonces vamos a hacer esto.
+
+19:45 - Oscar Ernesto Romero portales
+Ok.
+
+19:47 - JDK - Hector Torrez
+Ahora que ya sabes cómo obtener los datos con Fetch, vas a investigar y vas a utilizar esa librería.
+
+20:04 - JDK - Hector Torrez
+es para traer cosas asíncronas. Ahí vas a tener que investigar y con esa librería vas a reempasar los shields que afectan. Ahí vas a tener que investigar y te vas a dar cuenta por qué es mejor. Así como Spoiler te vas a dar cuenta que te trae más props que es Loading y Spending según algún error o cosas así. Entonces te permite hacer más cosas y vos miras los ejemplos y todo eso. Esto para los dos, los dos pueden utilizar estas librerías porque los dos van a tener los mismos problemas.
+
+20:50 - Oscar Ernesto Romero portales
+Entonces, no sé si tienes alguna pregunta.
+
+20:54 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+No, yo termino ahorita.
+
+20:56 - JDK - Hector Torrez
+pueda compartir el.
+
+20:58 - Orador no identificado
+Corregir.
+
+21:28 - JDK - Hector Torrez
+I Ese es el código. Este código lo agregan en Functions.php. Ahí van a tener que investigar cómo entrar el código. Este es para crear en las series. Y por si lo necesitan, es para exponer los menú.
+
+23:21 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Por si lo necesitan.
+
+23:24 - JDK - Hector Torrez
+a Walter creo que le va a servir porque no lo tenía activado. Pues si no lo haces con el snippet, no hay ningún problema. Ok, ok. Pero eso es lo que digo, se van a tener que ir al proyecto, se van en Teams, dentro del Team buscan su Team que tienen activado, entran y le va a aparecer un archivo que se llama functions.php. Ok, ok.
+
+23:51 - Oscar Ernesto Romero portales
+cuando me meto ahí y siempre lo intento guardar, siempre un error me da.
+
+23:57 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+Ah ok, pues intenta pegar eso, en caso no esté de error porque hay algún problema con el código.
+
+24:05 - JDK - Hector Torrez
+Lo que hacía a veces también era meterme desde Visual Studio Code y hacerlo desde la carpeta. Y otra cosa es lo que pueden descargar es este producto, perdón esto, llama Transmit, no sé si lo tienen.
+
+24:34 - Orador no identificado
+Llamada. Es este.
+
+24:37 - JDK - Hector Torrez
+Dice que es gratis. Es pagado pero lo pueden descargar gratis, contarles que no me están tardando de crédito. Entonces eso es para conectarse a un servidor, pero en el caso de que ustedes no lo tienen deployado, ahorita solo los paso para cuando tengan que trabajar con el webpage, sea en algún servidor. Pero ahorita prácticamente solo se van al, así como dice Oscar, solo se abren la carpeta y la abren, intentan abrirla en Visual Studio Code o en el editor que sea, y ahí lo cambian. Ok, no sé si tienen preguntas. Yo creo que no.
+
+25:30 - Oscar Ernesto Romero portales
+En parte tampoco. Cualquier cosa siempre no dejen preguntarme.
+
+25:37 - JDK - Hector Torrez
+escriban la duda aquí en el grupo, por si alguno de ustedes dos tiene la respuesta, ¿no? Así se pueden ayudar, que prácticamente es lo que se busca, ¿no? Que cada uno de nosotros nos ayudemos, porque cuando estemos, cuando ya entren a trabajar, van a notar esa dinámica, ¿no? Entonces, así no, porque no sé si ya están trabajando, no sé, es así, no les pregunté. Ok, entonces así como que para que se vayan familiarizando así ustedes escriben ya sea personalmente pues si les da pena o algo o en el grupo ponen la pregunta y ahí pues alguien les va a ayudarnos para que no tengan esos estancamientos o si tienen dudas de cómo hacer algo alguien les pueda apoyar Ok, entonces, con esas mejoras, ¿para qué día crees que las pueden tener? Porque lo siguiente que falta es el furer, y el furer sigue la misma dinámica que sin menus. Entonces, ¿para qué día crees que pueden tener las mejoras? Agendamos reunión y después de esa reunión nos movemos al furer y a las siguientes páginas. Viernes, yo creo que el viernes.
+
+27:00 - Oscar Ernesto Romero portales
+hoy y mañana trabajarlo y el viernes entregarlo, creo yo.
+
+27:04 - JDK - Hector Torrez#+#Oscar Ernesto Romero portales
+De mi parte, de parte de Walter, no sé. No sé, ¿y tú, Walter?
+
+27:11 - JDK - Hector Torrez#+#JDK - Walter Ceron
+Sí, yo creo que también para el viernes.
+
+27:14 - JDK - Walter Ceron#+#Oscar Ernesto Romero portales
+¿Para el viernes, siempre a las 9, verdad?
+
+27:18 - JDK - Hector Torrez
+Sí, a las 9.
+
+27:20 - Orador no identificado
+Ok.
+
+27:20 - JDK - Hector Torrez
+Ok, entonces, agendaré la reunión para el viernes a las 9. Así que, la verdad, veo bastante porque pues algo que nunca habían hecho y están investigando, han avanzado bastante la verdad, mejor de lo esperado y pues esas cositas nada más, no que prácticamente esas cositas se quedan cuando uno se enfrenta a errores o de tanto practicarlo ya pues se le queda, no es algo como que crítico, es algo que van a ir aprendiendo mientras practiquen, así que por todo demás, lo bien, ahí les quedan esas dos nuevas librerías para que puedan aprender cómo se hacen. Si quieren, en lugar de ponerlos para hacer la librería de sustra, pero si no quieren instalar una librería, pueden hacerlo con esto. Para que ustedes vean la diferencia.
+
+28:20 - Orador no identificado
+Sí. Sí.
+
+28:46 - JDK - Hector Torrez
+Lo que se utiliza hoy en día es el sistema. Problemas. No, no, no, no.
+
+29:13 - JDK - Hector Torrez
+No, no, no, no.
+
+29:39 - Orador no identificado
+Gracias.
