@@ -1,7 +1,7 @@
 // pages/Blog.tsx
 import Layout from '../components/Layout';
-import Hero from '../components/Hero';
-import PostCard from '../components/PostCard';
+import Hero from '../components/blog/Hero';
+import PostCard from '../components/blog/PostCard';
 import useBlog from '../hooks/useBlog';
 import { useLangStore } from '../store/useLangStore';
 
