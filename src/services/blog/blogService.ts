@@ -1,6 +1,6 @@
 // services/blogService.ts
-import API_URL from '../config/api';
-import type { BlogPageACF, BlogPost } from '../types/blog';
+import API_URL from '../../config/api';
+import type { BlogPageACF, BlogPost } from '../../types/blog/blog';
 
 export async function getBlogPage(pageId: number): Promise<BlogPageACF> {
   const res = await fetch(`${API_URL}/pages/${pageId}`);

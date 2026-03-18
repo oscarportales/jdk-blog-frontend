@@ -1,5 +1,5 @@
 // components/Hero.tsx
-import '../styles/hero.css';
+import '../../styles/hero.css';
 
 interface HeroProps {
   title: string;

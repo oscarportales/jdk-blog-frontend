@@ -1,15 +1,16 @@
 // components/Navbar.tsx
 import { useState, useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import useMenu from '../hooks/useMenu';
 import { useLangStore } from '../store/useLangStore';
 import useThemeSettings from '../hooks/useThemeSettings';
 import '../styles/navbar.css';
 
 function Navbar() {
-const { lang, setLang } = useLangStore();
-const [langDropdownOpen, setLangDropdownOpen] = useState(false);
-const [mobileOpen, setMobileOpen] = useState(false);
-const [hoveredItem, setHoveredItem] = useState<number | null>(null);
+  const { lang, setLang } = useLangStore();
+  const [langDropdownOpen, setLangDropdownOpen] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [hoveredItem, setHoveredItem] = useState<number | null>(null);
   const [mobileExpanded, setMobileExpanded] = useState<number | null>(null);
   const [mobileLangOpen, setMobileLangOpen] = useState(false);
   const langDropdownRef = useRef<HTMLLIElement>(null);
@@ -30,14 +31,14 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
   const getChildren = (parentId: number) =>
     menuItems.filter(item => item.parent === parentId || item.parent === String(parentId));
 
+  const getPath = (url: string) => {
+    try { return new URL(url).pathname; } catch { return url; }
+  };
+
   const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
   const isActive = (url: string) => {
-    try {
-      const path = new URL(url).pathname;
-      return currentPath === path || currentPath.startsWith(path + '/');
-    } catch {
-      return url === currentPath;
-    }
+    const path = getPath(url);
+    return currentPath === path || currentPath.startsWith(path + '/');
   };
 
   useEffect(() => {
@@ -61,14 +62,14 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
   };
 
   return (
-  <nav className="navbar w-full bg-white">
-<div className="max-w-[1400px] mx-auto px-16 md:px-24 py-12 flex items-center justify-between">
+    <nav className="navbar w-full bg-white">
+      <div className="max-w-[1400px] mx-auto px-16 md:px-24 py-12 flex items-center justify-between">
 
         {/* Logo */}
-        <a href="/">
+        <Link to="/">
           <img src={logoDesktop} alt="JDK Business Hub" className="hidden md:block h-10 w-auto" />
           <img src={logoMobile} alt="JDK Business Hub" className="block md:hidden h-8 w-auto" />
-        </a>
+        </Link>
 
         {/* Menú desktop */}
         <ul className="hidden md:flex items-center gap-12 list-none m-0 p-0">
@@ -87,9 +88,9 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
                 {hasChildren ? (
                   <button
                     className={[
-              'navbar-link text-[14px] font-medium transition-colors flex items-center gap-1 bg-transparent border-none cursor-pointer p-0',
+                      'navbar-link text-[14px] font-medium transition-colors flex items-center gap-1 bg-transparent border-none cursor-pointer p-0',
                       active ? 'text-[#1a3a6b]' : 'text-gray-700 hover:text-[#1a3a6b]',
-                      ].join(' ')}
+                    ].join(' ')}
                   >
                     <span dangerouslySetInnerHTML={{ __html: item.title.rendered }} />
                     <svg
@@ -100,14 +101,12 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
                     </svg>
                   </button>
                 ) : (
-                  <a
-                    href={item.url}
+                  <Link
+                    to={getPath(item.url)}
                     className={[
-  'navbar-link text-[14px] font-medium transition-colors',
-  active
-    ? 'text-[#1a3a6b]'
-    : 'text-gray-700 hover:text-[#1a3a6b]',
-].join(' ')}
+                      'navbar-link text-[14px] font-medium transition-colors no-underline',
+                      active ? 'text-[#1a3a6b]' : 'text-gray-700 hover:text-[#1a3a6b]',
+                    ].join(' ')}
                     dangerouslySetInnerHTML={{ __html: item.title.rendered }}
                   />
                 )}
@@ -116,9 +115,9 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
                 {hasChildren && hoveredItem === item.id && (
                   <div className="absolute left-0 top-full bg-white border border-gray-200 rounded shadow-lg py-2 min-w-[200px] z-50">
                     {children.map(child => (
-                      <a
+                      <Link
                         key={child.id}
-                        href={child.url}
+                        to={getPath(child.url)}
                         className={[
                           'block px-4 py-2 text-sm transition-colors no-underline',
                           isActive(child.url) ? 'text-blue-600 font-semibold' : 'text-gray-700 hover:text-blue-600',
@@ -154,13 +153,13 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
           </li>
         </ul>
 
-      {/* Botón REGÍSTRATE desktop */}
-    <a
-      href={btnUrl}
-      className="hidden md:block bg-[#0e1d3a] hover:bg-[#0a1528] text-white text-[16px] font-medium leading-[1.4] uppercase py-2 px-5 rounded transition-colors tracking-wide no-underline"
-      >
-      {btnTitle}
-      </a>
+        {/* Botón REGÍSTRATE desktop */}
+        <Link
+          to={getPath(btnUrl)}
+          className="hidden md:block bg-[#0e1d3a] hover:bg-[#0a1528] text-white text-[16px] font-medium leading-[1.4] uppercase py-2 px-5 rounded transition-colors tracking-wide no-underline"
+        >
+          {btnTitle}
+        </Link>
 
         {/* Hamburguesa mobile */}
         <button
@@ -173,7 +172,7 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
               <path d="M6 6l12 12M6 18L18 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
             ) : (
               <>
-                <line x1="3" y1="6"  x2="21" y2="6"  stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                 <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                 <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
               </>
@@ -200,10 +199,11 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
                     {children.length > 0 ? (
                       <span className="text-base font-medium text-gray-800" dangerouslySetInnerHTML={{ __html: item.title.rendered }} />
                     ) : (
-                      <a
-                        href={item.url}
+                      <Link
+                        to={getPath(item.url)}
                         className={`text-base font-medium no-underline ${active ? 'text-blue-600' : 'text-gray-800'}`}
                         dangerouslySetInnerHTML={{ __html: item.title.rendered }}
+                        onClick={() => setMobileOpen(false)}
                       />
                     )}
                     {children.length > 0 && (
@@ -219,7 +219,12 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
                     <ul className="list-none m-0 p-0 bg-gray-50">
                       {children.map(child => (
                         <li key={child.id} className="border-t border-gray-100">
-                          <a href={child.url} className="block px-10 py-3 text-sm text-gray-600 hover:text-blue-600 no-underline" dangerouslySetInnerHTML={{ __html: child.title.rendered }} />
+                          <Link
+                            to={getPath(child.url)}
+                            className="block px-10 py-3 text-sm text-gray-600 hover:text-blue-600 no-underline"
+                            dangerouslySetInnerHTML={{ __html: child.title.rendered }}
+                            onClick={() => setMobileOpen(false)}
+                          />
                         </li>
                       ))}
                     </ul>
@@ -255,12 +260,13 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
 
             {/* CTA mobile */}
             <li className="px-6 py-4">
-              <a
-                href={btnUrl}
+              <Link
+                to={getPath(btnUrl)}
                 className="block w-full text-center bg-[#1a3a6b] text-white text-sm font-bold py-3 rounded tracking-wide no-underline"
+                onClick={() => setMobileOpen(false)}
               >
                 {btnTitle}
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -269,4 +275,4 @@ const [hoveredItem, setHoveredItem] = useState<number | null>(null);
   );
 }
 
-export default Navbar;  
+export default Navbar;

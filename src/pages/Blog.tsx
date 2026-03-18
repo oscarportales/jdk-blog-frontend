@@ -2,12 +2,29 @@
 import Layout from '../components/Layout';
 import Hero from '../components/blog/Hero';
 import PostCard from '../components/blog/PostCard';
-import useBlog from '../hooks/useBlog';
+import useBlog from '../hooks/blog/useBlog';
 import { useLangStore } from '../store/useLangStore';
+import usePageTranslations from '../hooks/usePageTranslations';
+import { useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
+import WP_IDS from '../config/wordpressIds';
 
 function Blog() {
   const { lang } = useLangStore();
   const { pageInfo, heroImage, posts } = useBlog(lang);
+  const navigate = useNavigate();
+
+  const pageId = lang === 'es' ? WP_IDS.blogPageIdEs : WP_IDS.blogPageIdEn;
+  const { translations } = usePageTranslations(pageId);
+
+  // Cuando cambia el idioma, navega a la URL de la traducción sin recargar
+  useEffect(() => {
+    if (!translations[lang]) return;
+    const path = new URL(translations[lang]!.link).pathname;
+    if (window.location.pathname !== path) {
+      navigate(path, { replace: true });
+    }
+  }, [lang, translations, navigate]);
 
   return (
     <Layout>

@@ -1,8 +1,8 @@
-// hooks/useBlog.ts
+// hooks/blog/useBlog.ts
 import { useQuery } from '@tanstack/react-query';
-import { getBlogPage, getMediaUrl, getBlogPosts } from '../services/blogService';
-import type { BlogPageACF, BlogPost } from '../types/blog';
-import WP_IDS from '../config/wordpressIds';
+import { getBlogPage, getMediaUrl, getBlogPosts } from '../../services/blog/blogService';
+import type { BlogPageACF, BlogPost } from '../../types/blog/blog';
+import WP_IDS from '../../config/wordpressIds';
 
 interface UseBlogReturn {
   pageInfo: BlogPageACF | null;

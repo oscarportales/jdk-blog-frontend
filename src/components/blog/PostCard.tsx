@@ -1,5 +1,5 @@
 // components/PostCard.tsx
-import '../styles/posts.css';
+import '../../styles/posts.css';
 
 interface PostCardProps {
   imagen: string | undefined;

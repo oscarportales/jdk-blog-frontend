@@ -5,6 +5,8 @@ const WP_IDS = {
   menuIdEs: 11,
   menuIdEn: 12,
   themeSettingsId: 92,
+  pricePageIdEs: 181,
+  pricePageIdEn: 179,
   footerMenus: {
     col1En: 20,
     col1Es: 21,

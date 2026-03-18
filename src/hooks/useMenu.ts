@@ -1,7 +1,7 @@
 // hooks/useMenu.ts
 import { useQuery } from '@tanstack/react-query';
 import { getMenuItems } from '../services/menuService';
-import type { MenuItem } from '../types/menu';
+import type { MenuItem } from '../types/menu/menu';
 import WP_IDS from '../config/wordpressIds';
 import API_URL from '../config/api';
 

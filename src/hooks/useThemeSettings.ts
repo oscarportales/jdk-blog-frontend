@@ -2,7 +2,7 @@
 import { useQuery } from '@tanstack/react-query';
 import API_URL from '../config/api';
 import WP_IDS from '../config/wordpressIds';
-import type { ThemeSettings } from '../types/blog';
+import type { ThemeSettings } from '../types/blog/blog';
 
 async function getThemeSettings(): Promise<ThemeSettings> {
   const res = await fetch(`${API_URL}/pages/${WP_IDS.themeSettingsId}?acf_format=standard`);
